@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2025 沖繩 · 家庭特輯</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f7f3ec;color:#26303a}header{height:84vh;background:url(images/oki-182.jpg) center 35%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#14506bee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#c05a2e;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#e9e2d2}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 (no snow) */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2025 沖繩 · 家庭特輯</h1><p>2025 年 7 月 31 日 – 8 月 4 日 · 那霸 · 北谷 · 萬座毛 · 古宇利島 · 共 200 張</p></div></header>
+<nav><a href="#ch1">抵達那霸，神社與居酒屋</a><a href="#ch2">北谷海濱，美國村的夕陽</a><a href="#ch3">美國村與萬座毛</a><a href="#ch4">無邊際泳池的夕陽</a><a href="#ch5">古宇利島與燒肉之夜</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2025 年 7 月 31 日</div><h2>第一章 · 抵達那霸，神社與居酒屋</h2><p>清晨從台灣出發，中午抵達沖繩。第一餐是迴轉壽司與鮪魚握壽司，接著逛國際通的動漫商店，搭單軌電車到神社參拜——紅色鳥居、繪馬與金運籤，把旅行的好運先求好。晚上在居酒屋舉杯，沖繩的第一天就這樣熱熱鬧鬧展開。</p><div class="grid">
+<figure><img loading="lazy" src="images/oki-001.jpg" alt="出發清晨，家人站在東橫公路牌樓前留影，沖繩之旅正式開始"><figcaption>出發清晨，家人站在東橫公路牌樓前留影，沖繩之旅正式開始<span>2025-07-31 07:34 · IMG_8311</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-002.jpg" alt="機場停機坪上的華航客機，藍天下準備起飛"><figcaption>機場停機坪上的華航客機，藍天下準備起飛<span>2025-07-31 07:38 · IMG_8315</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-003.jpg" alt="抵達後第一餐的鮪魚握壽司，油亮的魚肉排成一列"><figcaption>抵達後第一餐的鮪魚握壽司，油亮的魚肉排成一列<span>2025-07-31 12:58 · IMG_8316</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-004.jpg" alt="迴轉壽司店裡舉杯乾杯，家人笑得開懷"><figcaption>迴轉壽司店裡舉杯乾杯，家人笑得開懷<span>2025-07-31 13:05 · IMG_8318</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-005.jpg" alt="迴轉壽司店裡家人舉杯相碰，盤子裡的壽司還沒吃完"><figcaption>迴轉壽司店裡家人舉杯相碰，盤子裡的壽司還沒吃完<span>2025-07-31 13:05 · IMG_8319</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-006.jpg" alt="商店裡巨大的鋼彈模型，紅色機身佔滿店面"><figcaption>商店裡巨大的鋼彈模型，紅色機身佔滿店面<span>2025-07-31 13:44 · IMG_8320</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-007.jpg" alt="動漫人物模型坐在長椅上，長靴與姿勢十分搶眼"><figcaption>動漫人物模型坐在長椅上，長靴與姿勢十分搶眼<span>2025-07-31 13:47 · IMG_8321</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-008.jpg" alt="家人坐在低頭的拳擊手模型旁，姿勢跟著一起垂下頭"><figcaption>家人坐在低頭的拳擊手模型旁，姿勢跟著一起垂下頭<span>2025-07-31 13:48 · IMG_8323</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-009.jpg" alt="家人坐在動漫模型旁合照，姿勢一模一樣逗趣"><figcaption>家人坐在動漫模型旁合照，姿勢一模一樣逗趣<span>2025-07-31 13:48 · IMG_8324</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-010.jpg" alt="家人與金髮動漫人物模型並肩坐在長椅上"><figcaption>家人與金髮動漫人物模型並肩坐在長椅上<span>2025-07-31 13:48 · IMG_8326</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-011.jpg" alt="從高處望向那霸市區，白色大樓旁一條綠意小河"><figcaption>從高處望向那霸市區，白色大樓旁一條綠意小河<span>2025-07-31 14:10 · IMG_8328</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-012.jpg" alt="單軌電車車廂裡，家人靠著彩繪座椅休息"><figcaption>單軌電車車廂裡，家人靠著彩繪座椅休息<span>2025-07-31 14:22 · IMG_8330</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-013.jpg" alt="紅色鳥居走廊掛滿繪馬，家人站在盡頭"><figcaption>紅色鳥居走廊掛滿繪馬，家人站在盡頭<span>2025-07-31 14:38 · IMG_8335</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-014.jpg" alt="神社裡家人搖鈴參拜，木造神龕金光閃閃"><figcaption>神社裡家人搖鈴參拜，木造神龕金光閃閃<span>2025-07-31 14:39 · IMG_8336</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-015.jpg" alt="神社架上整排白色狐狸陶偶，身上寫滿祈願文字"><figcaption>神社架上整排白色狐狸陶偶，身上寫滿祈願文字<span>2025-07-31 14:39 · IMG_8338</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-016.jpg" alt="家人在神社前比讚，紅白燈籠高掛身後"><figcaption>家人在神社前比讚，紅白燈籠高掛身後<span>2025-07-31 14:39 · IMG_8339</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-017.jpg" alt="紅色鳥居前一家三口自拍，笑容滿面"><figcaption>紅色鳥居前一家三口自拍，笑容滿面<span>2025-07-31 14:40 · IMG_8342</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-018.jpg" alt="千本鳥居般的紅色隧道，家人走在其中"><figcaption>千本鳥居般的紅色隧道，家人走在其中<span>2025-07-31 14:40 · IMG_8345</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-019.jpg" alt="紅色鳥居隧道裡，家人回頭向鏡頭揮手"><figcaption>紅色鳥居隧道裡，家人回頭向鏡頭揮手<span>2025-07-31 14:40 · IMG_8344</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-020.jpg" alt="木造神龕前擺著一顆紅色達摩，靜靜守著神社"><figcaption>木造神龕前擺著一顆紅色達摩，靜靜守著神社<span>2025-07-31 14:41 · IMG_8347</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-021.jpg" alt="家人站在注連繩圈裡，抱著紅色達摩合影"><figcaption>家人站在注連繩圈裡，抱著紅色達摩合影<span>2025-07-31 14:41 · IMG_8348</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-022.jpg" alt="家人抱著大達摩站在注連繩圈中央，笑得開心"><figcaption>家人抱著大達摩站在注連繩圈中央，笑得開心<span>2025-07-31 14:41 · IMG_8349</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-023.jpg" alt="銅鑄達摩像特寫，神情沉穩莊嚴"><figcaption>銅鑄達摩像特寫，神情沉穩莊嚴<span>2025-07-31 14:42 · IMG_8353</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-024.jpg" alt="金運神社的玻璃箱與招財貓，寫著金運二字"><figcaption>金運神社的玻璃箱與招財貓，寫著金運二字<span>2025-07-31 14:45 · IMG_8357</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-025.jpg" alt="家人在神社前舉起小御守，對著鏡頭燦笑"><figcaption>家人在神社前舉起小御守，對著鏡頭燦笑<span>2025-07-31 14:45 · IMG_8358</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-026.jpg" alt="手持金運籤詩，仔細讀著籤文內容"><figcaption>手持金運籤詩，仔細讀著籤文內容<span>2025-07-31 14:47 · IMG_8361</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-027.jpg" alt="首里城彩繪玻璃風格畫作，描繪琉球王國儀仗"><figcaption>首里城彩繪玻璃風格畫作，描繪琉球王國儀仗<span>2025-07-31 15:12 · IMG_8362</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-028.jpg" alt="居酒屋裡兩杯生啤酒碰杯，泡沫綿密"><figcaption>居酒屋裡兩杯生啤酒碰杯，泡沫綿密<span>2025-07-31 20:13 · IMG_8364</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-029.jpg" alt="居酒屋裡舉起一大杯生啤酒，滿足地閉上眼睛"><figcaption>居酒屋裡舉起一大杯生啤酒，滿足地閉上眼睛<span>2025-07-31 20:13 · IMG_8365</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-030.jpg" alt="木質居酒屋長桌，烤物與小菜擺滿桌面"><figcaption>木質居酒屋長桌，烤物與小菜擺滿桌面<span>2025-07-31 20:28 · IMG_8367</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-031.jpg" alt="店門口的紙燈籠與石獅子，寫著沖繩料理"><figcaption>店門口的紙燈籠與石獅子，寫著沖繩料理<span>2025-07-31 21:50 · IMG_8370</span></figcaption></figure>
+</div></section>
+<section id="ch2"><div class="date">2025 年 8 月 1 日</div><h2>第二章 · 北谷海濱，美國村的夕陽</h2><p>第二天往北谷移動。沖繩麵暖胃之後，沿著海岸看運河與沙灘，陽台上放一罐 Orion 啤酒，望著海灣發呆。傍晚的沙灘染上金色，美國村的聖誕商店亮起燈，度假的節奏慢慢鬆開。</p><div class="grid">
+<figure><img loading="lazy" src="images/oki-032.jpg" alt="餐廳內部木質隔間，安靜整潔的用餐空間"><figcaption>餐廳內部木質隔間，安靜整潔的用餐空間<span>2025-08-01 08:48 · IMG_8371</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-033.jpg" alt="家人在餐廳窗邊用餐，窗外是日式庭院景色"><figcaption>家人在餐廳窗邊用餐，窗外是日式庭院景色<span>2025-08-01 08:48 · IMG_8373</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-034.jpg" alt="沖繩麵上桌，蛋黃與蔥花點綴湯頭"><figcaption>沖繩麵上桌，蛋黃與蔥花點綴湯頭<span>2025-08-01 08:56 · IMG_8375</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-035.jpg" alt="沖繩麵上臥著一顆半熟蛋，旁邊小菜與紅湯匙"><figcaption>沖繩麵上臥著一顆半熟蛋，旁邊小菜與紅湯匙<span>2025-08-01 08:56 · IMG_8376</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-036.jpg" alt="國際通紀念品店門面，招牌色彩繽紛熱鬧"><figcaption>國際通紀念品店門面，招牌色彩繽紛熱鬧<span>2025-08-01 09:12 · IMG_8377</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-037.jpg" alt="北谷海濱全景，黃色欄杆與藍天白雲相映"><figcaption>北谷海濱全景，黃色欄杆與藍天白雲相映<span>2025-08-01 14:58 · IMG_8380</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-038.jpg" alt="北谷海濱的藍天白雲，沙灘與海灣一望無際"><figcaption>北谷海濱的藍天白雲，沙灘與海灣一望無際<span>2025-08-01 14:58 · IMG_8381</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-039.jpg" alt="運河與海灣交會處，橋梁橫跨碧綠水道"><figcaption>運河與海灣交會處，橋梁橫跨碧綠水道<span>2025-08-01 14:58 · IMG_8382</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-040.jpg" alt="筆直運河通向大海，兩岸建築整齊排列"><figcaption>筆直運河通向大海，兩岸建築整齊排列<span>2025-08-01 14:59 · IMG_8384</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-041.jpg" alt="筆直運河穿過北谷市區，碧綠水面映著藍天"><figcaption>筆直運河穿過北谷市區，碧綠水面映著藍天<span>2025-08-01 14:59 · IMG_8386</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-042.jpg" alt="陽台上的薑餅人裝飾，背景是海灣與高樓"><figcaption>陽台上的薑餅人裝飾，背景是海灣與高樓<span>2025-08-01 15:00 · IMG_8389</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-043.jpg" alt="高處俯瞰沙灘與海灣，曲線海岸一覽無遺"><figcaption>高處俯瞰沙灘與海灣，曲線海岸一覽無遺<span>2025-08-01 15:24 · IMG_8390</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-044.jpg" alt="高處俯瞰弧形沙灘與飯店，湛藍海灣環抱海岸"><figcaption>高處俯瞰弧形沙灘與飯店，湛藍海灣環抱海岸<span>2025-08-01 15:24 · IMG_8391</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-045.jpg" alt="陽台欄杆邊放著 Orion 啤酒，眺望沙灘海景"><figcaption>陽台欄杆邊放著 Orion 啤酒，眺望沙灘海景<span>2025-08-01 15:25 · IMG_8394</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-046.jpg" alt="傍晚沙灘人潮漸散，天空雲朵染上金邊"><figcaption>傍晚沙灘人潮漸散，天空雲朵染上金邊<span>2025-08-01 18:50 · IMG_8395</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-047.jpg" alt="傍晚的沙灘染上金光，高樓在夕陽下發亮"><figcaption>傍晚的沙灘染上金光，高樓在夕陽下發亮<span>2025-08-01 18:50 · IMG_8396</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-048.jpg" alt="夕陽沉入海平面，飯店建築在暮色中亮燈"><figcaption>夕陽沉入海平面，飯店建築在暮色中亮燈<span>2025-08-01 18:51 · IMG_8399</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-049.jpg" alt="美國村聖誕主題商店門口，家人站在招牌下"><figcaption>美國村聖誕主題商店門口，家人站在招牌下<span>2025-08-01 19:01 · IMG_8401</span></figcaption></figure>
+</div></section>
+<section id="ch3"><div class="date">2025 年 8 月 2 日上午 – 下午</div><h2>第三章 · 美國村與萬座毛</h2><p>早餐後逛美國村：巨型泰迪熊、胡桃鉗士兵、紅色復古卡車與帆船造景，全家合照拍個不停。接著到萬座毛，象鼻岩伸入湛藍大海，草原、峭壁與海風，是沖繩最經典的畫面。午後窗邊三杯 Orion 試飲，為這一天乾杯。</p><div class="grid">
+<figure><img loading="lazy" src="images/oki-050.jpg" alt="早餐時光，家人專心享用餐盤裡的料理"><figcaption>早餐時光，家人專心享用餐盤裡的料理<span>2025-08-02 08:37 · IMG_8403</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-051.jpg" alt="美國村街景，紅色小火車停在歐式建築前"><figcaption>美國村街景，紅色小火車停在歐式建築前<span>2025-08-02 09:33 · IMG_8405</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-052.jpg" alt="兩人在美國村聖誕大樓前自拍，身後鐘樓色彩繽紛"><figcaption>兩人在美國村聖誕大樓前自拍，身後鐘樓色彩繽紛<span>2025-08-02 09:33 · IMG_8406</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-053.jpg" alt="家人坐在巨型泰迪熊腳邊，聖誕商店就在身後"><figcaption>家人坐在巨型泰迪熊腳邊，聖誕商店就在身後<span>2025-08-02 09:34 · IMG_8408</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-054.jpg" alt="家人坐在巨型泰迪熊旁比 YA，胡桃鉗士兵守在後方"><figcaption>家人坐在巨型泰迪熊旁比 YA，胡桃鉗士兵守在後方<span>2025-08-02 09:34 · IMG_8410</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-055.jpg" alt="一家三口在美國村建築前自拍，藍天襯著彩色外牆"><figcaption>一家三口在美國村建築前自拍，藍天襯著彩色外牆<span>2025-08-02 09:35 · IMG_8414</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-056.jpg" alt="胡桃鉗士兵前全家合照，豎起大拇指"><figcaption>胡桃鉗士兵前全家合照，豎起大拇指<span>2025-08-02 09:35 · IMG_8417</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-057.jpg" alt="家人站在小熊火車旁，聖誕裝飾環繞四周"><figcaption>家人站在小熊火車旁，聖誕裝飾環繞四周<span>2025-08-02 09:36 · IMG_8420</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-058.jpg" alt="美國村彩色建築與白色躺椅，異國風情濃厚"><figcaption>美國村彩色建築與白色躺椅，異國風情濃厚<span>2025-08-02 09:38 · IMG_8426</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-059.jpg" alt="粉紅色牆面長廊，聖誕燈飾垂掛天花板"><figcaption>粉紅色牆面長廊，聖誕燈飾垂掛天花板<span>2025-08-02 09:43 · IMG_8442</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-060.jpg" alt="棕櫚樹與綠色欄杆之間，望出去是整片藍海"><figcaption>棕櫚樹與綠色欄杆之間，望出去是整片藍海<span>2025-08-02 09:43 · IMG_8443</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-061.jpg" alt="棕櫚樹與無邊際泳池望向大海，度假感十足"><figcaption>棕櫚樹與無邊際泳池望向大海，度假感十足<span>2025-08-02 09:43 · IMG_8444</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-062.jpg" alt="俯瞰美國村街區，尖塔建築與停車場盡收眼底"><figcaption>俯瞰美國村街區，尖塔建築與停車場盡收眼底<span>2025-08-02 09:44 · IMG_8445</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-063.jpg" alt="海濱露台的彩繪小桌與石凳，面朝大海排開"><figcaption>海濱露台的彩繪小桌與石凳，面朝大海排開<span>2025-08-02 09:45 · IMG_8448</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-064.jpg" alt="露台望向大海，棕櫚葉在藍天下搖曳"><figcaption>露台望向大海，棕櫚葉在藍天下搖曳<span>2025-08-02 09:45 · IMG_8450</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-065.jpg" alt="露台上望向海灣，棕櫚與藍天構成度假畫面"><figcaption>露台上望向海灣，棕櫚與藍天構成度假畫面<span>2025-08-02 09:45 · IMG_8451</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-066.jpg" alt="室內螺旋樓梯與霓虹招牌，工業風設計"><figcaption>室內螺旋樓梯與霓虹招牌，工業風設計<span>2025-08-02 09:46 · IMG_8453</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-067.jpg" alt="石獅子雕像望向海面，窗外水光粼粼"><figcaption>石獅子雕像望向海面，窗外水光粼粼<span>2025-08-02 09:47 · IMG_8456</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-068.jpg" alt="石獅子剪影守在拱門邊，遠處是海天一色"><figcaption>石獅子剪影守在拱門邊，遠處是海天一色<span>2025-08-02 09:47 · IMG_8457</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-069.jpg" alt="彩色建築中庭與棕櫚樹，拱門通道通向海邊"><figcaption>彩色建築中庭與棕櫚樹，拱門通道通向海邊<span>2025-08-02 09:48 · IMG_8459</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-070.jpg" alt="小天使石像站在海邊欄杆上，背後浪花拍岸"><figcaption>小天使石像站在海邊欄杆上，背後浪花拍岸<span>2025-08-02 09:49 · IMG_8460</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-071.jpg" alt="小天使石像立在海邊，背景是湛藍大海"><figcaption>小天使石像立在海邊，背景是湛藍大海<span>2025-08-02 09:49 · IMG_8462</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-072.jpg" alt="一家三口在帆船造景前自拍，海天一色"><figcaption>一家三口在帆船造景前自拍，海天一色<span>2025-08-02 09:53 · IMG_8463</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-073.jpg" alt="一家三口在帆船造景前自拍，身後是湛藍大海"><figcaption>一家三口在帆船造景前自拍，身後是湛藍大海<span>2025-08-02 09:53 · IMG_8465</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-074.jpg" alt="家人坐在木造帆船裡，船帆高聳入雲"><figcaption>家人坐在木造帆船裡，船帆高聳入雲<span>2025-08-02 09:53 · IMG_8468</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-075.jpg" alt="兩位家人站在帆船旁，碧海藍天作背景"><figcaption>兩位家人站在帆船旁，碧海藍天作背景<span>2025-08-02 09:53 · IMG_8471</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-076.jpg" alt="家人站在兩輛紅色復古卡車前，車頭圓燈閃亮"><figcaption>家人站在兩輛紅色復古卡車前，車頭圓燈閃亮<span>2025-08-02 10:48 · IMG_8477</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-077.jpg" alt="家人站在紅色復古卡車牆面前，造型吸睛"><figcaption>家人站在紅色復古卡車牆面前，造型吸睛<span>2025-08-02 10:48 · IMG_8488</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-078.jpg" alt="萬座毛石碑前全家合照，戴上帽子遮陽"><figcaption>萬座毛石碑前全家合照，戴上帽子遮陽<span>2025-08-02 11:50 · IMG_8492</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-079.jpg" alt="沖繩吉祥物人偶抱著看板，造型可愛"><figcaption>沖繩吉祥物人偶抱著看板，造型可愛<span>2025-08-02 11:51 · IMG_8495</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-080.jpg" alt="萬座毛步道上，家人撐傘走在草原與藍天之間"><figcaption>萬座毛步道上，家人撐傘走在草原與藍天之間<span>2025-08-02 11:56 · IMG_8497</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-081.jpg" alt="萬座毛象鼻岩伸入大海，草原與峭壁相連"><figcaption>萬座毛象鼻岩伸入大海，草原與峭壁相連<span>2025-08-02 11:57 · IMG_8498</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-082.jpg" alt="萬座毛象鼻岩伸入海中，岩洞下海水深藍"><figcaption>萬座毛象鼻岩伸入海中，岩洞下海水深藍<span>2025-08-02 11:57 · IMG_8499</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-083.jpg" alt="一家三口在萬座毛前自拍，象鼻岩就在身後"><figcaption>一家三口在萬座毛前自拍，象鼻岩就在身後<span>2025-08-02 11:58 · IMG_8501</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-084.jpg" alt="象鼻岩前一家三口自拍，墨鏡帽子全副武裝"><figcaption>象鼻岩前一家三口自拍，墨鏡帽子全副武裝<span>2025-08-02 11:58 · IMG_8504</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-085.jpg" alt="家人站在峭壁邊，象鼻岩與大海在身後"><figcaption>家人站在峭壁邊，象鼻岩與大海在身後<span>2025-08-02 11:59 · IMG_8506</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-086.jpg" alt="家人靠著草原欄杆自拍，象鼻岩與大海同框"><figcaption>家人靠著草原欄杆自拍，象鼻岩與大海同框<span>2025-08-02 11:59 · IMG_8508</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-087.jpg" alt="兩位家人靠著欄杆，象鼻岩完整入鏡"><figcaption>兩位家人靠著欄杆，象鼻岩完整入鏡<span>2025-08-02 11:59 · IMG_8509</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-088.jpg" alt="步道上家人撐傘遮陽，望向海平面"><figcaption>步道上家人撐傘遮陽，望向海平面<span>2025-08-02 11:59 · IMG_8511</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-089.jpg" alt="象鼻岩拱門特寫，海水在岩洞下閃爍"><figcaption>象鼻岩拱門特寫，海水在岩洞下閃爍<span>2025-08-02 12:00 · IMG_8514</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-090.jpg" alt="午後海面平靜，幾艘小船停在遠處海灣"><figcaption>午後海面平靜，幾艘小船停在遠處海灣<span>2025-08-02 12:01 · IMG_8516</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-091.jpg" alt="海岸線全景，雲影落在平靜海面上"><figcaption>海岸線全景，雲影落在平靜海面上<span>2025-08-02 12:01 · IMG_8518</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-092.jpg" alt="石獅子抱著 Orion 啤酒罐，逗趣迎賓"><figcaption>石獅子抱著 Orion 啤酒罐，逗趣迎賓<span>2025-08-02 13:05 · IMG_8521</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-093.jpg" alt="窗邊三杯 Orion 啤酒試飲組，窗外棕櫚搖曳"><figcaption>窗邊三杯 Orion 啤酒試飲組，窗外棕櫚搖曳<span>2025-08-02 13:16 · IMG_8522</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-094.jpg" alt="窗邊木盤上三杯 Orion 試飲，配著小碟下酒菜"><figcaption>窗邊木盤上三杯 Orion 試飲，配著小碟下酒菜<span>2025-08-02 13:17 · IMG_8523</span></figcaption></figure>
+</div></section>
+<section id="ch4"><div class="date">2025 年 8 月 2 日傍晚 – 夜</div><h2>第四章 · 無邊際泳池的夕陽</h2><p>回到飯店，整片無邊際泳池正對夕陽。太陽一點一點沉入海面，天空從橙紅轉成藍調，泳池亮起藍光，全家坐在池畔沙發上聊天、拍照、放空。夜裡煙火在天空綻放，開一瓶紅酒，這是這趟旅行最奢侈的慢時光。</p><div class="grid">
+<figure><img loading="lazy" src="images/oki-095.jpg" alt="飯店屋頂與泳池望向大海，雲影落在海面上"><figcaption>飯店屋頂與泳池望向大海，雲影落在海面上<span>2025-08-02 15:59 · IMG_8537</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-096.jpg" alt="飯店大廳落地窗望向泳池與海景，陽光灑入"><figcaption>飯店大廳落地窗望向泳池與海景，陽光灑入<span>2025-08-02 17:56 · IMG_8542</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-097.jpg" alt="家人坐在沙發上休息，棕櫚盆栽環繞"><figcaption>家人坐在沙發上休息，棕櫚盆栽環繞<span>2025-08-02 17:57 · IMG_8543</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-098.jpg" alt="家人坐在池畔沙發上滑手機，棕櫚葉影搖曳"><figcaption>家人坐在池畔沙發上滑手機，棕櫚葉影搖曳<span>2025-08-02 17:58 · IMG_8544</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-099.jpg" alt="夕陽下舉杯喝一口，陽光灑在臉上"><figcaption>夕陽下舉杯喝一口，陽光灑在臉上<span>2025-08-02 17:58 · IMG_8546</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-100.jpg" alt="家人低頭整理隨身物品，陽光落在肩上"><figcaption>家人低頭整理隨身物品，陽光落在肩上<span>2025-08-02 17:58 · IMG_8547</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-101.jpg" alt="無邊際泳池在暮色中泛著藍光，天空漸層"><figcaption>無邊際泳池在暮色中泛著藍光，天空漸層<span>2025-08-02 19:06 · IMG_8550</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-102.jpg" alt="黃昏的無邊際泳池與沙發區，天空漸漸暗下"><figcaption>黃昏的無邊際泳池與沙發區，天空漸漸暗下<span>2025-08-02 19:06 · IMG_8551</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-103.jpg" alt="泳池水面如鏡，倒映夕陽與樹影"><figcaption>泳池水面如鏡，倒映夕陽與樹影<span>2025-08-02 19:07 · IMG_8552</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-104.jpg" alt="泳池邊的白色陽傘與夕陽，樹影映在水面"><figcaption>泳池邊的白色陽傘與夕陽，樹影映在水面<span>2025-08-02 19:07 · IMG_8553</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-105.jpg" alt="無邊際泳池的水面連著海平線，夕陽沉在樹梢"><figcaption>無邊際泳池的水面連著海平線，夕陽沉在樹梢<span>2025-08-02 19:07 · IMG_8556</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-106.jpg" alt="夕陽沉入海面，泳池邊樹影婆娑"><figcaption>夕陽沉入海面，泳池邊樹影婆娑<span>2025-08-02 19:08 · IMG_8558</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-107.jpg" alt="太陽沉入海面那一刻，泳池倒映整片晚霞"><figcaption>太陽沉入海面那一刻，泳池倒映整片晚霞<span>2025-08-02 19:08 · IMG_8559</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-108.jpg" alt="樹影間的夕陽，海面泛起金色波光"><figcaption>樹影間的夕陽，海面泛起金色波光<span>2025-08-02 19:09 · IMG_8563</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-109.jpg" alt="直式畫面裡夕陽掛在樹林上方，泳池靜如鏡面"><figcaption>直式畫面裡夕陽掛在樹林上方，泳池靜如鏡面<span>2025-08-02 19:09 · IMG_8567</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-110.jpg" alt="橙紅夕陽懸在海平面上，雲層染成火色"><figcaption>橙紅夕陽懸在海平面上，雲層染成火色<span>2025-08-02 19:10 · IMG_8570</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-111.jpg" alt="橙紅夕陽穿過樹叢，泳池邊綠意盎然"><figcaption>橙紅夕陽穿過樹叢，泳池邊綠意盎然<span>2025-08-02 19:10 · IMG_8572</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-112.jpg" alt="家人站在泳池邊，夕陽在身後緩緩落下"><figcaption>家人站在泳池邊，夕陽在身後緩緩落下<span>2025-08-02 19:11 · IMG_8575</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-113.jpg" alt="夕陽前的家人特寫，橙色光暈柔和"><figcaption>夕陽前的家人特寫，橙色光暈柔和<span>2025-08-02 19:11 · IMG_8580</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-114.jpg" alt="夕陽半沉入海，紅霞滿天"><figcaption>夕陽半沉入海，紅霞滿天<span>2025-08-02 19:12 · IMG_8588</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-115.jpg" alt="太陽半沉入海，橙色雲層鋪滿整個天空"><figcaption>太陽半沉入海，橙色雲層鋪滿整個天空<span>2025-08-02 19:13 · IMG_8591</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-116.jpg" alt="夕陽特寫，半圓太陽貼著海平面"><figcaption>夕陽特寫，半圓太陽貼著海平面<span>2025-08-02 19:14 · IMG_8593</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-117.jpg" alt="放大的夕陽如一顆火球，貼著海平面燃燒"><figcaption>放大的夕陽如一顆火球，貼著海平面燃燒<span>2025-08-02 19:14 · IMG_8594</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-118.jpg" alt="日落後的藍調時刻，泳池與樹林安靜下來"><figcaption>日落後的藍調時刻，泳池與樹林安靜下來<span>2025-08-02 19:15 · IMG_8595</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-119.jpg" alt="晚霞燒成一片橙紅，海面只剩一線微光"><figcaption>晚霞燒成一片橙紅，海面只剩一線微光<span>2025-08-02 19:15 · IMG_8596</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-120.jpg" alt="藍調時刻的泳池，燈光亮起映照水面"><figcaption>藍調時刻的泳池，燈光亮起映照水面<span>2025-08-02 19:37 · IMG_8597</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-121.jpg" alt="夜幕低垂，泳池亮起深藍燈光，燭台在池邊閃爍"><figcaption>夜幕低垂，泳池亮起深藍燈光，燭台在池邊閃爍<span>2025-08-02 19:38 · IMG_8598</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-122.jpg" alt="飯店建築夜景，陽台燈火通明"><figcaption>飯店建築夜景，陽台燈火通明<span>2025-08-02 19:38 · IMG_8600</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-123.jpg" alt="家人坐在泳池邊沙發，藍色池水閃爍"><figcaption>家人坐在泳池邊沙發，藍色池水閃爍<span>2025-08-02 19:38 · IMG_8601</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-124.jpg" alt="泳池邊兩人自拍，舉手比 YA 笑開懷"><figcaption>泳池邊兩人自拍，舉手比 YA 笑開懷<span>2025-08-02 19:39 · IMG_8602</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-125.jpg" alt="兩人在藍光泳池邊自拍，手裡還端著酒杯"><figcaption>兩人在藍光泳池邊自拍，手裡還端著酒杯<span>2025-08-02 19:39 · IMG_8603</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-126.jpg" alt="藍色泳池與晚霞同框，夜色慢慢降臨"><figcaption>藍色泳池與晚霞同框，夜色慢慢降臨<span>2025-08-02 19:40 · IMG_8605</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-127.jpg" alt="全家在藍色泳池前合照，飯店燈火作背景"><figcaption>全家在藍色泳池前合照，飯店燈火作背景<span>2025-08-02 19:40 · IMG_8607</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-128.jpg" alt="全家在飯店泳池邊合照，背後大樓燈火通明"><figcaption>全家在飯店泳池邊合照，背後大樓燈火通明<span>2025-08-02 19:40 · IMG_8608</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-129.jpg" alt="家人躺在戶外沙發上放鬆，暮色漸深"><figcaption>家人躺在戶外沙發上放鬆，暮色漸深<span>2025-08-02 19:41 · IMG_8610</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-130.jpg" alt="飯店夜景前自拍，手持飲料享受夜晚"><figcaption>飯店夜景前自拍，手持飲料享受夜晚<span>2025-08-02 19:42 · IMG_8613</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-131.jpg" alt="家人躺在池畔沙發上看手機，晚霞在身後"><figcaption>家人躺在池畔沙發上看手機，晚霞在身後<span>2025-08-02 19:43 · IMG_8614</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-132.jpg" alt="家人閉眼小憩，晚霞在背景模糊成色塊"><figcaption>家人閉眼小憩，晚霞在背景模糊成色塊<span>2025-08-02 19:44 · IMG_8618</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-133.jpg" alt="家人攤在沙發上比出打電話手勢，笑得放鬆"><figcaption>家人攤在沙發上比出打電話手勢，笑得放鬆<span>2025-08-02 19:55 · IMG_8627</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-134.jpg" alt="夜幕低垂，泳池藍光與遠方餘暉相映"><figcaption>夜幕低垂，泳池藍光與遠方餘暉相映<span>2025-08-02 19:59 · IMG_8629</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-135.jpg" alt="陽台桌上的紅酒瓶，夜晚小酌時光"><figcaption>陽台桌上的紅酒瓶，夜晚小酌時光<span>2025-08-02 20:05 · IMG_8632</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-136.jpg" alt="飯店泳池夜景全景，藍光勾勒池畔輪廓"><figcaption>飯店泳池夜景全景，藍光勾勒池畔輪廓<span>2025-08-02 20:07 · IMG_8633</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-137.jpg" alt="夜空中煙火綻放成大圓，照亮整片夜色"><figcaption>夜空中煙火綻放成大圓，照亮整片夜色<span>2025-08-02 20:46 · IMG_8638</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-138.jpg" alt="紅色煙火在夜空散開，樹梢染上紫光"><figcaption>紅色煙火在夜空散開，樹梢染上紫光<span>2025-08-02 20:48 · IMG_8641</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-139.jpg" alt="金色煙火如瀑布垂落，夜空被點亮"><figcaption>金色煙火如瀑布垂落，夜空被點亮<span>2025-08-02 20:48 · IMG_8644</span></figcaption></figure>
+</div></section>
+<section id="ch5"><div class="date">2025 年 8 月 3 日 – 8 月 4 日</div><h2>第五章 · 古宇利島與燒肉之夜</h2><p>第三天開車北上古宇利島，大橋橫跨碧綠海面，沙灘赤腳散步、橋墩下乘涼，觀景台上把整片海灣收進全家福。傍晚回到岸邊看夕陽，兩個人並肩坐在海邊；晚上燒肉店開動，和牛在烤網上滋滋作響。隔天在飯店庭院留下最後一張合照，帶著滿滿的海與笑容回家。</p><div class="grid">
+<figure><img loading="lazy" src="images/oki-140.jpg" alt="清晨的海灣平靜無波，雲層覆在遠山之上"><figcaption>清晨的海灣平靜無波，雲層覆在遠山之上<span>2025-08-03 07:49 · IMG_8648</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-141.jpg" alt="清澈見底的海水與消波塊，藍得透明"><figcaption>清澈見底的海水與消波塊，藍得透明<span>2025-08-03 09:44 · IMG_8659</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-142.jpg" alt="清晨海面平靜如鏡，雲朵低垂天際"><figcaption>清晨海面平靜如鏡，雲朵低垂天際<span>2025-08-03 09:46 · IMG_8661</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-143.jpg" alt="沿海公路旁停滿車，碧綠海灣就在路邊"><figcaption>沿海公路旁停滿車，碧綠海灣就在路邊<span>2025-08-03 09:47 · IMG_8663</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-144.jpg" alt="停車場旁的碧綠海水，珊瑚礁清晰可見"><figcaption>停車場旁的碧綠海水，珊瑚礁清晰可見<span>2025-08-03 09:47 · IMG_8664</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-145.jpg" alt="沿海公路車流，左側綠山右側大海"><figcaption>沿海公路車流，左側綠山右側大海<span>2025-08-03 09:48 · IMG_8666</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-146.jpg" alt="租來的輕型車停在路邊，準備繼續行程"><figcaption>租來的輕型車停在路邊，準備繼續行程<span>2025-08-03 10:10 · IMG_8668</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-147.jpg" alt="古宇利大橋橫跨海面，小島岩石點綴其間"><figcaption>古宇利大橋橫跨海面，小島岩石點綴其間<span>2025-08-03 11:07 · IMG_8670</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-148.jpg" alt="古宇利大橋筆直伸向島嶼，海中礁岩相伴"><figcaption>古宇利大橋筆直伸向島嶼，海中礁岩相伴<span>2025-08-03 11:08 · IMG_8672</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-149.jpg" alt="沙灘上全家合照，大橋與岩石島在身後"><figcaption>沙灘上全家合照，大橋與岩石島在身後<span>2025-08-03 11:09 · IMG_8674</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-150.jpg" alt="一家三口在古宇利沙灘自拍，大橋橫跨身後"><figcaption>一家三口在古宇利沙灘自拍，大橋橫跨身後<span>2025-08-03 11:09 · IMG_8676</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-151.jpg" alt="沙灘上全家比讚合照，礁岩與大橋同框"><figcaption>沙灘上全家比讚合照，礁岩與大橋同框<span>2025-08-03 11:09 · IMG_8678</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-152.jpg" alt="家人沿著沙灘散步，海水清澈見底"><figcaption>家人沿著沙灘散步，海水清澈見底<span>2025-08-03 11:10 · IMG_8683</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-153.jpg" alt="家人赤腳走在水邊，浪花輕拍腳踝"><figcaption>家人赤腳走在水邊，浪花輕拍腳踝<span>2025-08-03 11:11 · IMG_8697</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-154.jpg" alt="家人赤腳走在沙灘水邊，島影在遠處"><figcaption>家人赤腳走在沙灘水邊，島影在遠處<span>2025-08-03 11:11 · IMG_8700</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-155.jpg" alt="家人站在淺灘望向岩石島，海天一色"><figcaption>家人站在淺灘望向岩石島，海天一色<span>2025-08-03 11:11 · IMG_8703</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-156.jpg" alt="大橋橋墩下，家人站在淺水裡乘涼"><figcaption>大橋橋墩下，家人站在淺水裡乘涼<span>2025-08-03 11:11 · IMG_8707</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-157.jpg" alt="大橋底下涉水而行，橋身在藍天下延伸"><figcaption>大橋底下涉水而行，橋身在藍天下延伸<span>2025-08-03 11:11 · IMG_8709</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-158.jpg" alt="家人開著園區小車，沿著花木小路前進"><figcaption>家人開著園區小車，沿著花木小路前進<span>2025-08-03 11:38 · IMG_8710</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-159.jpg" alt="接駁車上全家自拍，笑容燦爛"><figcaption>接駁車上全家自拍，笑容燦爛<span>2025-08-03 11:38 · IMG_8711</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-160.jpg" alt="熱帶庭園造景，棕櫚與灌木層次分明"><figcaption>熱帶庭園造景，棕櫚與灌木層次分明<span>2025-08-03 11:38 · IMG_8714</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-161.jpg" alt="樹影下望向海灣，橋梁遠遠橫跨"><figcaption>樹影下望向海灣，橋梁遠遠橫跨<span>2025-08-03 11:39 · IMG_8717</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-162.jpg" alt="熱帶植物夾道的石板路，白雲堆滿藍天"><figcaption>熱帶植物夾道的石板路，白雲堆滿藍天<span>2025-08-03 11:39 · IMG_8719</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-163.jpg" alt="高處眺望古宇利島海灣，雲朵蓬鬆如棉花"><figcaption>高處眺望古宇利島海灣，雲朵蓬鬆如棉花<span>2025-08-03 11:40 · IMG_8721</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-164.jpg" alt="觀景台上俯瞰海灣，棕櫚與積雲相映"><figcaption>觀景台上俯瞰海灣，棕櫚與積雲相映<span>2025-08-03 11:40 · IMG_8723</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-165.jpg" alt="蘇鐵與棕櫚之間望向海灣，雲影移動"><figcaption>蘇鐵與棕櫚之間望向海灣，雲影移動<span>2025-08-03 11:40 · IMG_8727</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-166.jpg" alt="庭園綠意框住遠處海面，夏日氣息濃厚"><figcaption>庭園綠意框住遠處海面，夏日氣息濃厚<span>2025-08-03 11:41 · IMG_8733</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-167.jpg" alt="觀景台上全家自拍，碧綠海灣在身後展開"><figcaption>觀景台上全家自拍，碧綠海灣在身後展開<span>2025-08-03 11:45 · IMG_8738</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-168.jpg" alt="餐廳磚牆前全家合照，招牌寫著店名"><figcaption>餐廳磚牆前全家合照，招牌寫著店名<span>2025-08-03 11:45 · IMG_8741</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-169.jpg" alt="餐廳內巨木裝置與旋轉樓梯，設計感十足"><figcaption>餐廳內巨木裝置與旋轉樓梯，設計感十足<span>2025-08-03 11:46 · IMG_8745</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-170.jpg" alt="俯瞰古宇利大橋與海灣，綠意環繞海岸"><figcaption>俯瞰古宇利大橋與海灣，綠意環繞海岸<span>2025-08-03 11:47 · IMG_8746</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-171.jpg" alt="高腳杯啤酒立在窗邊，窗外海景如畫"><figcaption>高腳杯啤酒立在窗邊，窗外海景如畫<span>2025-08-03 12:02 · IMG_8750</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-172.jpg" alt="家人舉起高腳杯啤酒比讚，窗外古宇利海景"><figcaption>家人舉起高腳杯啤酒比讚，窗外古宇利海景<span>2025-08-03 · IMG_8751</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-173.jpg" alt="高腳杯啤酒特寫，背景是碧綠海灣與綠意"><figcaption>高腳杯啤酒特寫，背景是碧綠海灣與綠意<span>2025-08-03 · IMG_8755</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-174.jpg" alt="家人坐在窗邊，面前是芒果聖代與海景"><figcaption>家人坐在窗邊，面前是芒果聖代與海景<span>2025-08-03 12:11 · IMG_8772</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-175.jpg" alt="落地窗前全家自拍，古宇利海灣盡收眼底"><figcaption>落地窗前全家自拍，古宇利海灣盡收眼底<span>2025-08-03 13:00 · IMG_8789</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-176.jpg" alt="雲層下的海灣全景，大橋通向遠方小島"><figcaption>雲層下的海灣全景，大橋通向遠方小島<span>2025-08-03 13:02 · IMG_8791</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-177.jpg" alt="家人靠窗望向大海，側臉映著海光"><figcaption>家人靠窗望向大海，側臉映著海光<span>2025-08-03 13:02 · IMG_8794</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-178.jpg" alt="碧綠海水與綠色海岸，層次分明的藍"><figcaption>碧綠海水與綠色海岸，層次分明的藍<span>2025-08-03 13:03 · IMG_8797</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-179.jpg" alt="觀景台紅柱與長椅，框住整片海景"><figcaption>觀景台紅柱與長椅，框住整片海景<span>2025-08-03 13:03 · IMG_8800</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-180.jpg" alt="觀景台木棧道上，家人張開雙臂迎風"><figcaption>觀景台木棧道上，家人張開雙臂迎風<span>2025-08-03 13:05 · IMG_8802</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-181.jpg" alt="家人站在觀景台盡頭，海灣在腳下展開"><figcaption>家人站在觀景台盡頭，海灣在腳下展開<span>2025-08-03 13:05 · IMG_8806</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-182.jpg" alt="觀景台鐘下全家合照，笑容與海景一樣明亮"><figcaption>觀景台鐘下全家合照，笑容與海景一樣明亮<span>2025-08-03 13:05 · IMG_8815</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-183.jpg" alt="傍晚海灣夕陽，樹影框住金色水面"><figcaption>傍晚海灣夕陽，樹影框住金色水面<span>2025-08-03 18:43 · IMG_8838</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-184.jpg" alt="夕陽灑在海面上，光路延伸到岸邊"><figcaption>夕陽灑在海面上，光路延伸到岸邊<span>2025-08-03 18:44 · IMG_8843</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-185.jpg" alt="傍晚沿海小路，夕陽把影子拉得好長"><figcaption>傍晚沿海小路，夕陽把影子拉得好長<span>2025-08-03 18:45 · IMG_8852</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-186.jpg" alt="棕櫚樹剪影與夕陽，海岸步道延伸遠方"><figcaption>棕櫚樹剪影與夕陽，海岸步道延伸遠方<span>2025-08-03 18:46 · IMG_8861</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-187.jpg" alt="平靜海灣與遠方建築，暮色溫柔"><figcaption>平靜海灣與遠方建築，暮色溫柔<span>2025-08-03 18:47 · IMG_8863</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-188.jpg" alt="黃昏海灣水面如鏡，對岸建築亮起微光"><figcaption>黃昏海灣水面如鏡，對岸建築亮起微光<span>2025-08-03 18:47 · IMG_8867</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-189.jpg" alt="河口與海灣交會，夕陽餘暉染紅雲層"><figcaption>河口與海灣交會，夕陽餘暉染紅雲層<span>2025-08-03 19:01 · IMG_8896</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-190.jpg" alt="沙灘與平靜海面，天空漸層由橙轉藍"><figcaption>沙灘與平靜海面，天空漸層由橙轉藍<span>2025-08-03 19:04 · IMG_8902</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-191.jpg" alt="夕陽沉入雲層，海面倒映橙紅光影"><figcaption>夕陽沉入雲層，海面倒映橙紅光影<span>2025-08-03 19:11 · IMG_8906</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-192.jpg" alt="防波堤外的夕陽沉入海面，天空漸暗"><figcaption>防波堤外的夕陽沉入海面，天空漸暗<span>2025-08-03 19:11 · IMG_8910</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-193.jpg" alt="手持水瓶望向夕陽，瓶身折射暮光"><figcaption>手持水瓶望向夕陽，瓶身折射暮光<span>2025-08-03 19:12 · IMG_8914</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-194.jpg" alt="兩位家人坐在岸邊看夕陽，背影溫馨"><figcaption>兩位家人坐在岸邊看夕陽，背影溫馨<span>2025-08-03 19:13 · IMG_8921</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-195.jpg" alt="兩人並肩坐在海邊看夕陽，背影安靜溫暖"><figcaption>兩人並肩坐在海邊看夕陽，背影安靜溫暖<span>2025-08-03 19:13 · IMG_8923</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-196.jpg" alt="家人並肩坐在海邊，夕陽沉入海平面"><figcaption>家人並肩坐在海邊，夕陽沉入海平面<span>2025-08-03 19:14 · IMG_8925</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-197.jpg" alt="燒肉店門面燈籠亮起，傍晚準備開動"><figcaption>燒肉店門面燈籠亮起，傍晚準備開動<span>2025-08-03 19:19 · IMG_8926</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-198.jpg" alt="烤網上的和牛肉片，油花分布均勻"><figcaption>烤網上的和牛肉片，油花分布均勻<span>2025-08-03 20:50 · IMG_8928</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-199.jpg" alt="家人在燒肉店開心用餐，烤盤滋滋作響"><figcaption>家人在燒肉店開心用餐，烤盤滋滋作響<span>2025-08-03 20:50 · IMG_8929</span></figcaption></figure>
+<figure><img loading="lazy" src="images/oki-200.jpg" alt="返程日家人站在飯店庭院合照，旅程圓滿落幕"><figcaption>返程日家人站在飯店庭院合照，旅程圓滿落幕<span>2025-08-04 12:58 · IMG_8933</span></figcaption></figure>
+</div></section>
+<section id="mood" class="mood"><div class="date">心情寫照</div><h2>海的那邊，慢慢走</h2>
+<p>沖繩的海，是會讓人把步調放慢的藍。五天四夜，從那霸的神社走到北谷的沙灘，從萬座毛的象鼻岩走到古宇利島的大橋，我們沒有趕行程，只是把每一天交給海風與夕陽。</p>
+<p>最難忘的是那個傍晚：無邊際泳池的水面映著整片晚霞，全家坐在池畔，什麼都不做，看太陽一點一點沉進海裡。孩子長大了，能這樣一起出門、一起發呆的日子，其實不多；所以每一張合照，都想好好留著。</p>
+<p>慢慢走，走到海的那邊；慢慢走，陪家人把日子過成風景。這趟沖繩之旅，收進相簿的是兩百張照片，收進心裡的，是我們一起看過的那片藍。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>
+var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;}
+imgs.forEach(function(im,i){im.onclick=function(){lb.style.display='block';show(i);};});
+document.getElementById('close').onclick=function(){lb.style.display='none';};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1);};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1);};
+lb.onclick=function(e){if(e.target===lb)lb.style.display='none';};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+</script>
+
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script></body></html>
